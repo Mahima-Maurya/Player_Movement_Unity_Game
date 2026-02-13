@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 515250075c0c595e5f5a5e71122159444e4e4a2f7a7d7f602f284d66b4b76661
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 07030c0351575d5a5a570d7549720e4413154c297b7975667a701e67e4e36460
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 5208550255505f58550b5c7212740c44174e4a2e2e7e70642b7d1e37b3b2616b
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 5b030c005c040d5f090c5b7245765a444116482e74792335742c1f64b0e5323a
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 5600040704040d5f5456087615730f44444f482c742e70692b714864b2b2603b
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 060804520603595e5858552644220c4444164f7e287d7e672e2b1c65bae36c3a
+      flags: 0
+    RecentlyUsedScenePath-0:
+      value: 22424703114646770818092e036c73150012147b623d28393930
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 1
+  m_StandbyImportWorkerCount: 1
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 0
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1
